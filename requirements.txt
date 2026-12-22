@@ -3,3 +3,6 @@ todus-sdk
 python-dotenv
 pyrogram
 tgcrypto
+mega-lite
+curl_cffi
+beautifulsoup4
